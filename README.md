@@ -1,16 +1,36 @@
-# React + Vite
+# 🎰 Lottery Game App – React
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A simple and fun lottery game built using **React** as part of my **#100DaysOfCode** journey.
 
-Currently, two official plugins are available:
+## 🚀 Features
+- Generates random lottery tickets
+- User wins when the sum of numbers equals **15**
+- Component-based architecture
+- State management using `useState`
+- Clean and reusable components
+- Conditional rendering for win message
+- Styled UI with CSS
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## 🧠 Concepts Learned
+- React component structure
+- Lifting state up
+- Passing functions as props
+- Managing arrays and objects in state
+- Reusability and clean code practices
+- Conditional rendering
 
-## React Compiler
+## 🛠️ Tech Stack
+- React
+- JavaScript (ES6)
+- CSS
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## 📸 Preview
+_(Add a screenshot here if you want)_
 
-## Expanding the ESLint configuration
+## 📅 Progress
+Day 72 of #100DaysOfCode
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+---
+
+Feel free to clone the repo and improve it further 🚀
+
