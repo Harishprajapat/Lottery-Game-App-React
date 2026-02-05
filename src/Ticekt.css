@@ -1,0 +1,6 @@
+.Ticekt {
+  display: flex;
+  justify-content: center;
+  gap: 12px;
+  margin: 1rem 0;
+}   
